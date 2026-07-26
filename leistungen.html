@@ -1,0 +1,125 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Leistungen – Nisius Heizungsbau</title><!-- Titel im Browser-Tab -->
+<meta name="description" content="Alle Vorteile einer Wärmepumpe von Nisius Heizungsbau: Förderung, schneller Einbau, individuelle Planung und langjährige Garantie."><!-- Beschreibung für Google-Suchergebnisse -->
+
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiches Favicon wie auf jeder Seite -->
+<link rel="stylesheet" href="assets/styles.css"><!-- gemeinsames Stylesheet, identisch auf jeder Seite eingebunden -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HEADER: identisch auf jeder Seite, "Leistungen" ist hier als aktiv markiert -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo, transparenter Hintergrund -->
+    </a>
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- unsichtbare Checkbox für das CSS-Hamburger-Menü -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon -->
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span><!-- drei Balken des Hamburger-Icons -->
+    </label>
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html" class="active">Leistungen</a><!-- aktueller Menüpunkt, deshalb Klasse "active" -->
+      <a href="ablauf.html">Ablauf</a><!-- führt zur Ablauf-Seite -->
+      <a href="modelle.html">Modelle</a><!-- führt zur Modelle-Seite -->
+      <a href="kontakt.html">Kontakt</a><!-- führt zur Kontakt-Seite -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="kontakt.html" class="btn btn-primary btn-small">Beratung anfragen</a><!-- Handlungsaufruf im Menü -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- SEITEN-KOPF: kompakter Titelbereich statt des großen Startseiten-Heros -->
+<!-- ============================================================ -->
+<section class="page-hero"><!-- gleicher Grünverlauf wie der große Hero, aber kompakter -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="eyebrow">Warum eine Wärmepumpe</div><!-- Kategorie-Kennzeichnung -->
+    <h1>Weniger Verbrauch, mehr Unabhängigkeit</h1><!-- Seitentitel -->
+    <p>Eine Wärmepumpe von Nisius Heizungsbau nutzt Umgebungswärme statt Öl oder Gas – geplant für Ihr Haus, nicht von der Stange.</p><!-- kurze Einleitung -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- VORTEILS-KARTEN: die vier zentralen Argumente für eine Wärmepumpe -->
+<!-- ============================================================ -->
+<section id="leistungen"><!-- Hauptinhalt der Seite -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="benefit-grid"><!-- responsives Kartenraster mit vier Vorteilen -->
+
+      <div class="benefit-card"><!-- Vorteil 1: Förderung -->
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#155c4c" stroke-width="2"><path d="M12 2v20M4 12h16"/></svg></div><!-- einfaches Plus-Symbol für "Zuschuss/Förderung" -->
+        <h3>Bis zu 70&nbsp;% Förderung</h3><!-- Titel des Vorteils -->
+        <p>Wir unterstützen Sie bei Ihrem KfW-Förderantrag – von der Beratung bis zu den passenden Unterlagen.</p><!-- Beschreibung -->
+      </div>
+
+      <div class="benefit-card"><!-- Vorteil 2: Einbaudauer -->
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#155c4c" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><!-- Uhr-Symbol für "schnelle Umsetzung" -->
+        <h3>Einbau in 2–4 Tagen</h3><!-- Titel -->
+        <p>Bei den meisten Bestandsgebäuden tauschen wir Ihre alte Heizung ohne lange Ausfallzeit.</p><!-- Beschreibung -->
+      </div>
+
+      <div class="benefit-card"><!-- Vorteil 3: individuelle Planung -->
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#155c4c" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m6 0h3a1 1 0 001-1V10m-10 11v-6h4v6"/></svg></div><!-- Haus-Symbol für "individuell passend" -->
+        <h3>Passt zu Ihrem Haus</h3><!-- Titel -->
+        <p>Wir prüfen Dämmung, Heizkörper und Warmwasserbedarf – keine Pauschallösung von der Stange.</p><!-- Beschreibung -->
+      </div>
+
+      <div class="benefit-card"><!-- Vorteil 4: Garantie -->
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#155c4c" stroke-width="2"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg></div><!-- Schild-Symbol für "Garantie/Sicherheit" -->
+        <h3>Bis zu 10 Jahre Garantie möglich</h3><!-- Titel -->
+        <p>Auf Anlage und Einbau. Wartung und Störfälle übernehmen wir persönlich vor Ort.</p><!-- Beschreibung -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KURZER CTA-STREIFEN: verweist auf die Kontakt-Seite -->
+<!-- ============================================================ -->
+<section class="alt-bg"><!-- alternierender Grünton zur Abgrenzung -->
+  <div class="wrap" style="text-align:center;"><!-- zentrierter Inhalt -->
+    <h2 style="margin-bottom:20px;">Neugierig, was sich für Ihr Haus lohnt?</h2><!-- kurze Überschrift -->
+    <a href="kontakt.html" class="btn btn-white">Kostenlose Beratung anfragen</a><!-- führt zur Kontakt-Seite -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: identisch auf jeder Seite -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+    <div class="footer-brand"><!-- linker Footer-Block: Logo-Karte und Adresse jetzt nebeneinander statt Adresse in einer Zeile darunter -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo für Lesbarkeit -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+    <div class="vaillant-badge"><!-- Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompaktes Vaillant-Logo -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- führt zur echten Impressum-Seite -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+  </div>
+</footer>
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->

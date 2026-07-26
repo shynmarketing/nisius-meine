@@ -1,0 +1,124 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Impressum – Nisius Heizungsbau</title><!-- Titel im Browser-Tab -->
+<meta name="description" content="Impressum von Nisius Heizungsbau GmbH & Co. KG, Calberlah."><!-- Beschreibung für Google-Suchergebnisse -->
+<meta name="robots" content="noindex"><!-- rechtliche Seiten wie das Impressum werden üblicherweise nicht in Suchmaschinen gelistet -->
+
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiches Favicon wie auf jeder Seite -->
+<link rel="stylesheet" href="assets/styles.css"><!-- gemeinsames Stylesheet, identisch auf jeder Seite eingebunden -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HEADER: identisch auf jeder Seite. Das Impressum ist kein eigener
+     Menüpunkt, daher ist hier keiner der Links als "active" markiert -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo, transparenter Hintergrund -->
+    </a>
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- unsichtbare Checkbox für das CSS-Hamburger-Menü -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon -->
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span><!-- drei Balken des Hamburger-Icons -->
+    </label>
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html">Leistungen</a><!-- führt zur Leistungen-Seite -->
+      <a href="ablauf.html">Ablauf</a><!-- führt zur Ablauf-Seite -->
+      <a href="modelle.html">Modelle</a><!-- führt zur Modelle-Seite -->
+      <a href="kontakt.html">Kontakt</a><!-- führt zur Kontakt-Seite -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="kontakt.html" class="btn btn-primary btn-small">Beratung anfragen</a><!-- Handlungsaufruf im Menü -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- SEITEN-KOPF: kompakter Titelbereich, gleicher Stil wie auf den anderen Unterseiten -->
+<!-- ============================================================ -->
+<section class="page-hero"><!-- gleicher Grünverlauf wie der große Hero, aber kompakter -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <h1>Impressum</h1><!-- Seitentitel, hier bewusst ohne zusätzliche Eyebrow-Kennzeichnung -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- IMPRESSUMS-INHALT: rechtlich vorgeschriebene Angaben nach §5 TMG -->
+<!-- ============================================================ -->
+<section id="impressum"><!-- Hauptinhalt der Seite -->
+  <div class="wrap" style="max-width:760px;"><!-- etwas schmalere Textspalte für bessere Lesbarkeit von Fließtext -->
+
+    <div class="benefit-card" style="margin-bottom:24px;"><!-- weiße Karte, gleicher Stil wie die Karten auf den anderen Seiten, hier für die Firmenangaben -->
+      <p style="color:#5c6b64;">Nisius Heizungsbau GmbH &amp; Co. KG<br>Hauptstraße 67<br>38547 Calberlah</p><!-- Firmenname und Anschrift -->
+    </div>
+
+    <div class="benefit-card" style="margin-bottom:24px;"><!-- eigene Karte für die Vertretungsverhältnisse -->
+      <h3 style="margin-bottom:10px;">Vertreten durch</h3><!-- Zwischenüberschrift -->
+      <p style="color:#5c6b64;margin-bottom:14px;">Nisius Verwaltungs GmbH, Calberlah (Amtsgericht Hildesheim HRB 210366)</p><!-- vertretungsberechtigte Gesellschaft -->
+      <p style="color:#5c6b64;margin-bottom:14px;">Diese vertreten durch:<br>Erik Nisius</p><!-- natürliche Person, die die Verwaltungs-GmbH vertritt -->
+      <p style="color:#5c6b64;margin-bottom:14px;">Handelsregister: HRA 203215<br>Registergericht: Amtsgericht Hildesheim</p><!-- Registerangaben der KG -->
+      <p style="color:#5c6b64;">Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>DE458768329</p><!-- USt-IdNr., von der internen Steuernummer zu unterscheiden -->
+    </div>
+
+    <div class="benefit-card" style="margin-bottom:24px;"><!-- eigene Karte für die Handwerkskammer-Zugehörigkeit (SHK-Betrieb, zulassungspflichtiges Handwerk) -->
+      <h3 style="margin-bottom:10px;">Zuständige Handwerkskammer</h3><!-- Zwischenüberschrift -->
+      <p style="color:#5c6b64;">Handwerkskammer Braunschweig-Lüneburg-Stade</p>
+    </div>
+
+    <div class="benefit-card" style="margin-bottom:24px;"><!-- eigene Karte für die Kontaktdaten -->
+      <h3 style="margin-bottom:10px;">Kontakt</h3><!-- Zwischenüberschrift -->
+      <p style="color:#5c6b64;">
+        Telefon: <a href="tel:+491788770044" style="color:#155c4c;font-weight:600;">0178 8770044</a><br><!-- echte Telefonnummer, klickbar -->
+        E-Mail: <a href="mailto:info@nisius-heizungsbau.de" style="color:#155c4c;font-weight:600;">info@nisius-heizungsbau.de</a><!-- echte E-Mail-Adresse, klickbar -->
+      </p>
+    </div>
+
+    <div class="benefit-card" style="margin-bottom:24px;"><!-- eigene Karte für die Verbraucherstreitbeilegung -->
+      <h3 style="margin-bottom:10px;">Verbraucherstreitbeilegung / Universalschlichtungsstelle</h3><!-- gesetzlich vorgeschriebener Hinweis -->
+      <p style="color:#5c6b64;">Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p><!-- Standard-Hinweistext -->
+    </div>
+
+    <div class="benefit-card"><!-- eigene Karte für die Bildrechte -->
+      <h3 style="margin-bottom:10px;">Bildrechte</h3><!-- Zwischenüberschrift -->
+      <p style="color:#5c6b64;">© Vaillant Deutschland GmbH &amp; Co. KG</p><!-- Bildnachweis für verwendete Vaillant-Markenzeichen/Abbildungen -->
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: identisch auf jeder Seite -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+    <div class="footer-brand"><!-- linker Footer-Block: Logo-Karte und Adresse jetzt nebeneinander statt Adresse in einer Zeile darunter -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo für Lesbarkeit -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+    <div class="vaillant-badge"><!-- Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompaktes Vaillant-Logo -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- diese Seite selbst -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+  </div>
+</footer>
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->

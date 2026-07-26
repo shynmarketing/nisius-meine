@@ -1,0 +1,212 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Kontakt – Nisius Heizungsbau</title><!-- Titel im Browser-Tab -->
+<meta name="description" content="Kostenlose Beratung anfragen: Rufen Sie Nisius Heizungsbau an, schreiben Sie uns oder nutzen Sie das mehrstufige Anfrageformular."><!-- Beschreibung für Google-Suchergebnisse -->
+
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiches Favicon wie auf jeder Seite -->
+<link rel="stylesheet" href="assets/styles.css"><!-- gemeinsames Stylesheet, identisch auf jeder Seite eingebunden -->
+<link rel="stylesheet" href="assets/form-wizard.css"><!-- zusätzliches Stylesheet NUR für das mehrstufige Anfrageformular auf dieser Seite -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HEADER: identisch auf jeder Seite, "Kontakt" ist hier als aktiv markiert -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo, transparenter Hintergrund -->
+    </a>
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- unsichtbare Checkbox für das CSS-Hamburger-Menü -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon -->
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span><!-- drei Balken des Hamburger-Icons -->
+    </label>
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html">Leistungen</a><!-- führt zur Leistungen-Seite -->
+      <a href="ablauf.html">Ablauf</a><!-- führt zur Ablauf-Seite -->
+      <a href="modelle.html">Modelle</a><!-- führt zur Modelle-Seite -->
+      <a href="kontakt.html" class="active">Kontakt</a><!-- aktueller Menüpunkt, deshalb Klasse "active" -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="#kontakt" class="btn btn-primary btn-small">Beratung anfragen</a><!-- springt auf dieser Seite direkt zum Formular -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- SEITEN-KOPF: kompakter Titelbereich statt des großen Startseiten-Heros -->
+<!-- ============================================================ -->
+<section class="page-hero"><!-- gleicher Grünverlauf wie der große Hero, aber kompakter -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="eyebrow">Kostenlose Beratung</div><!-- Kategorie-Kennzeichnung -->
+    <h1>Lassen Sie uns über Ihr Haus sprechen</h1><!-- Seitentitel -->
+    <p>Rufen Sie an, schreiben Sie uns oder füllen Sie das kurze Anfrageformular aus – wir melden uns innerhalb eines Werktags mit einem Beratungstermin bei Ihnen vor Ort.</p><!-- kurze Einleitung -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DIREKTER DRAHT: Telefon/E-Mail weiterhin sichtbar für alle, die lieber direkt anrufen -->
+<!-- ============================================================ -->
+<div class="trust"><!-- schmaler Streifen, gleicher Stil wie die Vertrauensleiste auf der Startseite -->
+  <div class="wrap" style="justify-content:center; gap:36px;"><!-- zentriert statt verteilt, da hier nur zwei Elemente stehen -->
+    <a href="tel:+491788770044" style="font-weight:700;">📞 0178 8770044</a><!-- echte Telefonnummer, klickbar für Mobilgeräte -->
+    <a href="mailto:info@nisius-heizungsbau.de" style="font-weight:700;">✉️ info@nisius-heizungsbau.de</a><!-- echte E-Mail-Adresse -->
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- MEHRSTUFIGES ANFRAGEFORMULAR (Wizard) -->
+<!-- Läuft über assets/form-wizard.js, sendet die Daten per fetch()
+     an die Vercel-Funktion api/kontakt.js, die die E-Mail verschickt. -->
+<!-- ============================================================ -->
+<section id="kontakt"><!-- Hauptinhalt der Seite, gleicher Anker wie zuvor -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="wizard"><!-- die weiße Formular-Karte -->
+      <p class="step-eyebrow">Anfrageformular</p><!-- kleine, immer gleich sichtbare Kennzeichnung über jedem Schritt -->
+
+      <form novalidate><!-- novalidate: wir übernehmen die Prüfung selbst per JavaScript, siehe form-wizard.js -->
+
+        <!-- Ehrlichkeits-Feld gegen Spam-Bots: für Menschen unsichtbar (siehe .hp-field in form-wizard.css) -->
+        <input type="text" name="firma_website" class="hp-field" tabindex="-1" autocomplete="off"><!-- bleibt bei echten Besuchern immer leer -->
+
+        <!-- ---------------- SCHRITT 1: Haustyp ---------------- -->
+        <div class="wizard-step is-active" data-kind="choice"><!-- data-kind="choice" = Auswahl-Kacheln, Einzelauswahl (kein data-multi) -->
+          <h2>Bitte geben Sie an, um welche Art von Gebäude es sich handelt:</h2><!-- Frage von Schritt 1 -->
+          <div class="choice-grid"><!-- Raster der Auswahl-Kacheln -->
+            <div class="choice-card" data-value="Einfamilienhaus"><!-- Kachel 1 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7M6 10v9a1 1 0 001 1h4v-6h2v6h4a1 1 0 001-1v-9"/></svg><!-- Haus-Symbol -->
+              <span>Einfamilienhaus</span>
+            </div>
+            <div class="choice-card" data-value="Mehrfamilienhaus"><!-- Kachel 2 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/></svg><!-- Gebäude-Symbol -->
+              <span>Mehrfamilienhaus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------------- SCHRITT 2: Anlass der Anfrage ---------------- -->
+        <div class="wizard-step" data-kind="choice"><!-- Einzelauswahl -->
+          <h2>Worum geht es bei Ihrer Anfrage?</h2><!-- Frage von Schritt 2 -->
+          <div class="choice-grid"><!-- Raster der Auswahl-Kacheln -->
+            <div class="choice-card" data-value="Umstieg auf neue Heizung"><!-- Kachel 1 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13M13 3l4 4-4 4"/><path d="M20 17H7M11 21l-4-4 4-4"/></svg><!-- Austausch-Symbol für den Umstieg auf eine neue Heizung -->
+              <span>Umstieg auf neue Heizung</span>
+            </div>
+            <div class="choice-card" data-value="Wartung"><!-- Kachel 2 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></svg><!-- Werkzeugkoffer-Symbol für Wartung -->
+              <span>Wartung</span>
+            </div>
+            <div class="choice-card" data-value="Kundendienst oder Reparatur"><!-- Kachel 3 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7l3 3-7 7-3-3zM17 4l3 3-2 2-3-3zM4 20l4-4"/></svg><!-- Schraubenschlüssel-Symbol für Kundendienst/Reparatur -->
+              <span>Kundendienst oder Reparatur</span>
+            </div>
+            <div class="choice-card" data-value="Sonstiges"><!-- Kachel 4 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg><!-- Drei-Punkte-Symbol für "Sonstiges" -->
+              <span>Sonstiges</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------------- SCHRITT 3: Art der Heizung ---------------- -->
+        <div class="wizard-step" data-kind="choice"><!-- Einzelauswahl -->
+          <h2>Um welche Art von Heizung geht es?</h2><!-- Frage von Schritt 3 -->
+          <div class="choice-grid"><!-- Raster der Auswahl-Kacheln -->
+            <div class="choice-card" data-value="Wärmepumpe"><!-- Kachel 1 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.5"/><path d="M12 12c0-3.5 2-6 4.5-6S19 8 17 10s-3.5 2-5 2zM12 12c-3.5 0-6-2-6-4.5S8 5 10 7s2 3.5 2 5zM12 12c0 3.5-2 6-4.5 6S5 16 7 14s3.5-2 5-2zM12 12c3.5 0 6 2 6 4.5S16 19 14 17s-2-3.5-2-5z"/></svg><!-- Ventilator-Symbol für Wärmepumpe -->
+              <span>Wärmepumpe</span>
+            </div>
+            <div class="choice-card" data-value="Gasheizung"><!-- Kachel 2 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 5 6.2 5 9.8a5 5 0 01-10 0C7 9.2 9.5 6 12 3z"/></svg><!-- Flammen-Symbol für Gasheizung -->
+              <span>Gasheizung</span>
+            </div>
+            <div class="choice-card" data-value="Sonstiges"><!-- Kachel 3 -->
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg><!-- Drei-Punkte-Symbol für "Sonstiges" -->
+              <span>Sonstiges</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------------- SCHRITT 4: Kontaktdaten (Pflichtfelder + optionale Angaben + Absenden) ---------------- -->
+        <div class="wizard-step" data-kind="contact"><!-- data-kind="contact" = Pflichtfelder werden vor dem Absenden geprüft -->
+          <h2>Kontaktdaten</h2><!-- Frage von Schritt 4 -->
+          <div class="field"><!-- Namensfeld -->
+            <label for="w-name">Name *</label>
+            <input type="text" id="w-name" name="name" placeholder="Ihr Name ..." required>
+          </div>
+          <div class="field"><!-- Wohnort-Feld -->
+            <label for="w-wohnort">Wohnort *</label>
+            <input type="text" id="w-wohnort" name="wohnort" placeholder="Ihre Stadt/Gemeinde ..." required>
+          </div>
+          <div class="field"><!-- Telefonfeld -->
+            <label for="w-telefon">Telefonnummer *</label>
+            <input type="tel" id="w-telefon" name="telefon" placeholder="+49 ..." required>
+          </div>
+          <div class="field"><!-- E-Mail-Feld -->
+            <label for="w-email">E-Mail *</label>
+            <input type="email" id="w-email" name="email" placeholder="Ihre E-Mail ..." required>
+          </div>
+          <div class="field"><!-- optionales Feld: Baujahr des Heizgeräts -->
+            <label for="w-baujahr">Baujahr des Heizgerätes</label>
+            <input type="text" id="w-baujahr" name="baujahr" placeholder="Wenn bekannt">
+          </div>
+          <div class="field"><!-- optionales Feld: Hersteller und Typ -->
+            <label for="w-herstellertyp">Hersteller und Typ</label>
+            <input type="text" id="w-herstellertyp" name="hersteller_typ" placeholder="Wenn bekannt">
+          </div>
+          <div class="consent-row"><!-- Datenschutz-Zustimmung -->
+            <input type="checkbox" id="w-consent" name="consent" required>
+            <label for="w-consent" style="margin:0;font-weight:400;">Hiermit akzeptiere ich, dass meine Angaben zur Bearbeitung dieser Anfrage gespeichert und verarbeitet werden. *</label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;" data-wizard-submit>Formular absenden</button><!-- ersetzt den "Weiter"-Pfeil auf dem letzten Schritt -->
+        </div>
+
+        <!-- ---------------- Fortschrittsbalken + Navigations-Pfeile (für alle Schritte sichtbar) ---------------- -->
+        <div class="wizard-nav"><!-- Zurück-Pfeil, Fortschrittsbalken, Weiter-Pfeil -->
+          <button type="button" class="wizard-arrow" data-wizard-back aria-label="Zurück" disabled>←</button><!-- auf Schritt 1 deaktiviert -->
+          <div class="wizard-progress-track"><div class="wizard-progress-fill"></div></div><!-- Breite wird per JavaScript gesetzt -->
+          <button type="button" class="wizard-arrow is-primary" data-wizard-next aria-label="Weiter">→</button><!-- wird auf dem letzten Schritt per JavaScript ausgeblendet -->
+        </div>
+        <p class="wizard-hint" aria-live="polite"></p><!-- kurze Hinweistexte, z. B. wenn eine Pflichtangabe fehlt -->
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: identisch auf jeder Seite -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+    <div class="footer-brand"><!-- linker Footer-Block: Logo-Karte und Adresse jetzt nebeneinander statt Adresse in einer Zeile darunter -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo für Lesbarkeit -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+    <div class="vaillant-badge"><!-- Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompaktes Vaillant-Logo -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- führt zur echten Impressum-Seite -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+  </div>
+</footer>
+
+<!-- Diese eine Zeile bindet die einzige JavaScript-Datei des Projekts ein – nur für den Formular-Wizard auf dieser Seite. -->
+<script src="assets/form-wizard.js" defer></script><!-- "defer" lädt das Skript im Hintergrund und führt es erst nach dem HTML aus -->
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->

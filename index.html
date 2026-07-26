@@ -1,0 +1,280 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Nisius Heizungsbau – Ihr Wärmepumpen-Fachpartner für die Region Meine</title><!-- Titel im Browser-Tab, regionale Variante für Meine -->
+<meta name="description" content="Nisius Heizungsbau: Vaillant Fachpartner für Wärmepumpen – kostenlose Beratung, Förderung und Einbau aus einer Hand."><!-- Beschreibung für Google-Suchergebnisse -->
+
+<!--
+  ============================================================
+  REGIONALE INDEX-VARIANTE: Meine
+  ============================================================
+  Diese Datei ist eine auf Meine zugeschnittene Kopie der
+  Haupt-Startseite index.html, erzeugt aus derselben Vorlage.
+  Alle anderen Unterseiten (Leistungen, Ablauf, Modelle, Kontakt,
+  Impressum, Datenschutz) werden weiterhin gemeinsam genutzt.
+  ============================================================
+-->
+
+<!-- Google Fonts: "Manrope" laden – kostenlos, Open-Font-License, uneingeschränkt kommerziell nutzbar, serifenlos, elegant & trotzdem bodenständig -->
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<!-- Favicon: das freigestellte Flammensymbol aus dem echten Nisius-Logo, als eigene Bilddatei im assets-Ordner -->
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiche Datei wird von jeder Seite im Ordner verwendet -->
+
+<!-- Gemeinsames Stylesheet: identisch auf jeder Seite eingebunden, damit das Design zentral gepflegt werden kann -->
+<link rel="stylesheet" href="assets/styles.css"><!-- enthält sämtliche CSS-Regeln, siehe Kommentare in der Datei selbst -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HINWEISLEISTE: schmaler Streifen ganz oben, nur ein dezenter Verweis
+     auf die bestehende Hauptwebsite, bewusst zurückhaltend gestaltet und
+     getrennt von den eigentlichen Handlungsaufrufen im Hero -->
+<!-- ============================================================ -->
+<div class="top-notice"><!-- schmale Leiste oberhalb des eigentlichen Headers -->
+  <a href="https://nisius-heizungsbau.de/" target="_blank" rel="noopener">Hier geht es zu unserer Hauptwebsite →</a><!-- externer Link, öffnet in neuem Tab -->
+</div>
+
+<!-- ============================================================ -->
+<!-- HEADER: Logo, Navigation, Kontakt-Kurzweg, Hamburger für Mobil -->
+<!-- Dieser Block ist auf JEDER Seite im Ordner identisch (bis auf die "active"-Markierung) -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+
+    <!-- Logo: Original-Logo-Datei, verlinkt auf die Startseite -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt immer zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo aus dem assets-Ordner, transparenter Hintergrund -->
+    </a>
+
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante: Meine -->
+
+    <!-- Checkbox für das reine CSS-Hamburger-Menü (unsichtbar, steuert nur den Zustand) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- kein JavaScript nötig: :checked-Zustand wird per CSS ausgewertet -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon, mit der Checkbox verknüpft -->
+      <span class="bar"></span><!-- erster Balken -->
+      <span class="bar"></span><!-- zweiter Balken -->
+      <span class="bar"></span><!-- dritter Balken -->
+    </label>
+
+    <!-- Navigation: jetzt echte Seiten-Links statt Sprungmarken, da jede Sektion eine eigene Datei ist -->
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html">Leistungen</a><!-- führt zur eigenen Leistungen-Seite -->
+      <a href="ablauf.html">Ablauf</a><!-- führt zur eigenen Ablauf-Seite -->
+      <a href="modelle.html">Modelle</a><!-- führt zur eigenen Modelle-Seite -->
+      <a href="kontakt.html">Kontakt</a><!-- führt zur eigenen Kontakt-Seite -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="kontakt.html" class="btn btn-primary btn-small">Beratung anfragen</a><!-- prominenter Handlungsaufruf direkt im Menü -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- HERO: Erste Bildschirmseite mit Kernversprechen (nur auf der Startseite) -->
+<!-- ============================================================ -->
+<section class="hero"><!-- dunkelgrüner Einstiegsbereich, jetzt mit echten Projektfotos als sich wiederholender Hintergrund-Galerie -->
+
+  <!-- Foto-Galerie im Hintergrund: reines CSS, kein JavaScript. aria-hidden, da rein dekorativ und die Fotos inhaltlich nichts zur Überschrift beitragen -->
+  <div class="hero-gallery" aria-hidden="true">
+    <div class="hero-gallery-track"><!-- die 4 Fotos werden hier ZWEIMAL hintereinander eingefügt, das ist der Trick für eine nahtlose Endlos-Schleife -->
+      <!-- Foto-Satz 1 -->
+      <img src="assets/images/gallery/nisius-firmenwagen.jpg" alt=""><!-- Firmenfahrzeug mit Nisius-Beschriftung -->
+      <img src="assets/images/gallery/nisius-waermepumpe-aussen-1.jpg" alt=""><!-- installierte Vaillant-Wärmepumpe an einer Hauswand -->
+      <img src="assets/images/gallery/nisius-heiztechnik-innen.jpg" alt=""><!-- Heiztechnik-Raum mit Vaillant-Gerät und Speichern -->
+      <img src="assets/images/gallery/nisius-waermepumpe-aussen-2.jpg" alt=""><!-- weitere installierte Wärmepumpe im Garten -->
+      <!-- Foto-Satz 2 (exakte Wiederholung von Satz 1, damit die Animation ohne sichtbaren Sprung endlos läuft) -->
+      <img src="assets/images/gallery/nisius-firmenwagen.jpg" alt="">
+      <img src="assets/images/gallery/nisius-waermepumpe-aussen-1.jpg" alt="">
+      <img src="assets/images/gallery/nisius-heiztechnik-innen.jpg" alt="">
+      <img src="assets/images/gallery/nisius-waermepumpe-aussen-2.jpg" alt="">
+    </div>
+  </div>
+  <div class="hero-gallery-overlay" aria-hidden="true"></div><!-- halbtransparenter Grün-Schleier über den Fotos für Text-Lesbarkeit und Marken-Look -->
+
+  <div class="wrap hero-inner"><!-- zentrierter, auf Lesbarkeit begrenzter Textblock -->
+    <div class="eyebrow">Vaillant Fachpartner · Meisterbetrieb</div><!-- kurze Vertrauens-Kennzeichnung über der Hauptüberschrift -->
+
+    <h1>Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span>.</h1><!-- Hauptüberschrift, regionale Variante: Meine -->
+
+    <p class="lede">Von der kostenlosen Beratung über die Fördermittel bis zum Einbau: Wir planen und installieren Ihre Vaillant-Wärmepumpe termintreu und aus einer Hand.</p><!-- Kurzbeschreibung des Leistungsversprechens -->
+    <div class="hero-actions"><!-- die zwei wichtigsten Handlungsaufrufe der Seite -->
+      <a href="kontakt.html" class="btn btn-primary">Kostenlose Beratung anfragen</a><!-- primärer CTA: führt zur Kontakt-Seite -->
+      <a href="modelle.html" class="btn btn-ghost">Unsere Modelle ansehen</a><!-- sekundärer CTA: führt zur Modelle-Seite -->
+    </div>
+    <p class="hero-note">25+ Jahre Erfahrung  ·  Vaillant Premium Partner  ·  bis zu 70&nbsp;% staatliche Förderung möglich</p><!-- Vertrauenszeile als schlichter Text statt bunter Badges -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- VERTRAUENSLEISTE: Partner-Badge + kurze Fakten -->
+<!-- ============================================================ -->
+<div class="trust"><!-- schmaler Streifen direkt unter dem Hero -->
+  <div class="wrap"><!-- zentrierter, begrenzter Inhalt -->
+    <div class="vaillant-badge"><!-- Partner-Kennzeichnung: echtes Original-Vaillant-Logo + Zusatztext -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo"><!-- Original-Logo des Partners Vaillant -->
+      <span class="vcap">Premium Partner</span><!-- kurzer Zusatztext zur Partnerschaft -->
+    </div>
+    <div class="trust-items"><!-- kurze, textbasierte Vertrauenspunkte -->
+      <span>Meisterbetrieb seit über 25 Jahren</span><!-- Erfahrungsargument -->
+      <span>Festpreisgarantie</span><!-- Preissicherheit -->
+      <span>Unterstützung beim Förderantrag</span><!-- Serviceversprechen -->
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- KURZÜBERBLICK: Leistungen (Details auf eigener Seite leistungen.html) -->
+<!-- ============================================================ -->
+<section id="leistungen-teaser"><!-- eigener Ankerpunkt, falls von außen direkt hierher verlinkt wird -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="section-head"><!-- zentrierte Einleitung der Sektion -->
+      <div class="eyebrow">Warum eine Wärmepumpe</div><!-- Kategorie-Kennzeichnung -->
+      <h2>Weniger Verbrauch, mehr Unabhängigkeit</h2><!-- Sektionsüberschrift -->
+      <p>Bis zu 70&nbsp;% Förderung, Einbau in wenigen Tagen und bis zu 10 Jahre Garantie – alle Vorteile im Detail auf unserer Leistungen-Seite.</p><!-- kurze Zusammenfassung statt der vollen Kartenliste -->
+    </div>
+    <div style="text-align:center;"><!-- zentrierter Button unter dem Einleitungstext -->
+      <a href="leistungen.html" class="btn btn-white">Alle Leistungen ansehen</a><!-- führt zur eigenen Leistungen-Seite mit den vier Vorteils-Karten -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KURZÜBERBLICK: Ablauf (Details auf eigener Seite ablauf.html) -->
+<!-- ============================================================ -->
+<section class="alt-bg" id="ablauf-teaser"><!-- alternierender, kräftigerer Grünton zur optischen Trennung -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="section-head"><!-- zentrierte Einleitung -->
+      <div class="eyebrow">So läuft es ab</div><!-- Kategorie-Kennzeichnung -->
+      <h2>Von der Beratung bis zum warmen Gebäude</h2><!-- Sektionsüberschrift -->
+      <p>Fünf feste Schritte, ein Ansprechpartner – den kompletten Ablauf finden Sie auf unserer Ablauf-Seite.</p><!-- kurze Zusammenfassung -->
+    </div>
+    <div style="text-align:center;"><!-- zentrierter Button -->
+      <a href="ablauf.html" class="btn btn-white">Ablauf im Detail</a><!-- führt zur eigenen Ablauf-Seite mit der 5-Schritte-Zeitleiste -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KURZÜBERBLICK: Modelle (Details auf eigener Seite modelle.html) -->
+<!-- ============================================================ -->
+<section id="modelle-teaser"><!-- eigener Ankerpunkt -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="section-head"><!-- zentrierte Einleitung -->
+      <div class="eyebrow">Unsere Modelle</div><!-- Kategorie-Kennzeichnung -->
+      <h2>Vaillant Wärmepumpen, von uns eingebaut</h2><!-- Sektionsüberschrift -->
+      <p>Als Vaillant Premium Partner setzen wir auf bewährte Technik – die drei Modelle im Vergleich finden Sie auf unserer Modelle-Seite.</p><!-- kurze Zusammenfassung -->
+    </div>
+    <div style="text-align:center;"><!-- zentrierter Button -->
+      <a href="modelle.html" class="btn btn-white">Modelle vergleichen</a><!-- führt zur eigenen Modelle-Seite mit den drei Produktkarten -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KUNDENSTIMMEN – auf Kundenwunsch deaktiviert (soll vorerst nicht -->
+<!-- sichtbar sein), Markup bleibt zur späteren Wiederverwendung erhalten. -->
+<!-- ============================================================ -->
+<!--
+<section class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kundenstimmen</div>
+      <h2>Was unsere Kunden sagen</h2>
+    </div>
+    <div class="testi-grid">
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">„Termin gehalten, Angebot exakt wie besprochen, bei der Förderung wurden wir von Nisius bestens unterstützt. Kann ich nur empfehlen.“</p>
+        <div class="testi-author"><div class="avatar">M.</div>Melanie K., Einfamilienhaus Baujahr 1998</div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">„Alte Ölheizung raus, Wärmepumpe rein – in anderthalb Tagen war alles fertig und lief sofort ruhig.“</p>
+        <div class="testi-author"><div class="avatar">T.</div>Torben S., Zweifamilienhaus</div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">„Ehrliche Beratung ohne Verkaufsdruck. Sie haben uns auch gesagt, was sich für unser Haus nicht lohnt.“</p>
+        <div class="testi-author"><div class="avatar">S.</div>Familie Grote</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+-->
+
+
+<!-- ============================================================ -->
+<!-- FÖRDER-BANNER: staatlicher Zuschuss als eigener Blickpunkt -->
+<!-- ============================================================ -->
+<section><!-- eigene Sektion, damit der Banner viel Weißraum um sich hat -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="foerderung"><!-- grüne, abgerundete Banner-Fläche -->
+      <div><!-- linke Seite: Text -->
+        <div class="eyebrow">KfW-Förderung 2026</div><!-- Kategorie-Kennzeichnung -->
+        <h2>Bis zu 70&nbsp;% Zuschuss auf Ihre neue Wärmepumpe</h2><!-- Kernaussage des Banners -->
+      </div>
+      <div><!-- rechte Seite: Zahl + Button -->
+        <div class="big">70%</div><!-- große, auffällige Prozentzahl -->
+        <a href="kontakt.html" class="btn btn-white">Beratung anfragen</a><!-- Handlungsaufruf, führt zur Kontakt-Seite -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KONTAKT-CTA: kurzer Verweis auf die eigene Kontakt-Seite (Formular liegt dort) -->
+<!-- ============================================================ -->
+<section class="alt-bg"><!-- alternierender Grünton -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="section-head" style="margin-bottom:24px;"><!-- zentrierte Einleitung, etwas weniger Abstand nach unten -->
+      <div class="eyebrow">Kostenlose Beratung</div><!-- Kategorie-Kennzeichnung -->
+      <h2>Lassen Sie uns über Ihr Haus sprechen</h2><!-- Überschrift -->
+      <p>Rufen Sie an, schreiben Sie uns oder nutzen Sie unser Kontaktformular – wir melden uns innerhalb eines Werktags.</p><!-- erklärender Text -->
+    </div>
+    <div style="text-align:center;"><!-- zentrierter Button -->
+      <a href="kontakt.html" class="btn btn-primary">Zum Kontaktformular</a><!-- führt zur eigenen Kontakt-Seite mit Formular und Kontaktdaten -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: rechtliche Angaben, Partner-Hinweis, Links -->
+<!-- Dieser Block ist auf JEDER Seite im Ordner identisch -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+
+    <div class="footer-brand"><!-- linker Footer-Block: volles Original-Logo (inkl. Tagline & GmbH-Zusatz) jetzt nebeneinander mit der Adresse statt darüber -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo, da der dunkle Original-Farbverlauf auf grünem Grund sonst kaum lesbar wäre -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline "Kundendienst - Wärmepumpen - Heizung - Sanitär" -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+
+    <div class="vaillant-badge"><!-- kleiner Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompakte Variante des Original-Vaillant-Logos -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- führt zur echten Impressum-Seite -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+
+  </div>
+</footer>
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->

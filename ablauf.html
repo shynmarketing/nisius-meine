@@ -1,0 +1,126 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Ablauf – Nisius Heizungsbau</title><!-- Titel im Browser-Tab -->
+<meta name="description" content="So läuft der Einbau Ihrer Wärmepumpe ab: von der kostenlosen Beratung über die Förderung bis zur Einweisung – in fünf festen Schritten."><!-- Beschreibung für Google-Suchergebnisse -->
+
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiches Favicon wie auf jeder Seite -->
+<link rel="stylesheet" href="assets/styles.css"><!-- gemeinsames Stylesheet, identisch auf jeder Seite eingebunden -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HEADER: identisch auf jeder Seite, "Ablauf" ist hier als aktiv markiert -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo, transparenter Hintergrund -->
+    </a>
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- unsichtbare Checkbox für das CSS-Hamburger-Menü -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon -->
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span><!-- drei Balken des Hamburger-Icons -->
+    </label>
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html">Leistungen</a><!-- führt zur Leistungen-Seite -->
+      <a href="ablauf.html" class="active">Ablauf</a><!-- aktueller Menüpunkt, deshalb Klasse "active" -->
+      <a href="modelle.html">Modelle</a><!-- führt zur Modelle-Seite -->
+      <a href="kontakt.html">Kontakt</a><!-- führt zur Kontakt-Seite -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="kontakt.html" class="btn btn-primary btn-small">Beratung anfragen</a><!-- Handlungsaufruf im Menü -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- SEITEN-KOPF: kompakter Titelbereich statt des großen Startseiten-Heros -->
+<!-- ============================================================ -->
+<section class="page-hero"><!-- gleicher Grünverlauf wie der große Hero, aber kompakter -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="eyebrow">So läuft es ab</div><!-- Kategorie-Kennzeichnung -->
+    <h1>Von der Beratung bis zum warmen Gebäude</h1><!-- Seitentitel -->
+    <p>Fünf feste Schritte, ein Ansprechpartner – Sie müssen sich um nichts selbst kümmern.</p><!-- kurze Einleitung -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PROZESS-ZEITLEISTE: die fünf Schritte von der Beratung bis zum Service -->
+<!-- ============================================================ -->
+<section id="ablauf"><!-- Hauptinhalt der Seite -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="timeline"><!-- schmale, gut lesbare Prozessliste -->
+
+      <div class="tl-row"><!-- Schritt 1 -->
+        <div class="tl-num">01</div><!-- Schrittnummer -->
+        <div><h3>Kostenlose Vor-Ort-Beratung</h3><p>Wir prüfen Gebäude, Heizlast und mögliche Fördersumme – unverbindlich und ohne Verkaufsdruck.</p></div><!-- Titel + Beschreibung -->
+      </div>
+
+      <div class="tl-row"><!-- Schritt 2 -->
+        <div class="tl-num">02</div>
+        <div><h3>Planung &amp; Festpreisangebot</h3><p>Sie erhalten ein Angebot mit Festpreis, passendem Vaillant-Modell und realistischem Zeitplan.</p></div>
+      </div>
+
+      <div class="tl-row"><!-- Schritt 3 -->
+        <div class="tl-num">03</div>
+        <div><h3>Wir unterstützen beim Förderantrag</h3><p>Wir helfen Ihnen beim KfW-Antrag und stehen bei den nötigen Unterlagen beratend zur Seite.</p></div>
+      </div>
+
+      <div class="tl-row"><!-- Schritt 4 -->
+        <div class="tl-num">04</div>
+        <div><h3>Einbau in 2–4 Tagen</h3><p>Unser Meisterteam tauscht die alte Anlage und nimmt die Wärmepumpe fachgerecht in Betrieb.</p></div>
+      </div>
+
+      <div class="tl-row"><!-- Schritt 5 -->
+        <div class="tl-num">05</div>
+        <div><h3>Einweisung &amp; Service</h3><p>Sie lernen die Steuerung kennen, wir bleiben für Wartung und Fragen Ihr fester Ansprechpartner.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KURZER CTA-STREIFEN: verweist auf die Kontakt-Seite -->
+<!-- ============================================================ -->
+<section class="alt-bg"><!-- alternierender Grünton zur Abgrenzung -->
+  <div class="wrap" style="text-align:center;"><!-- zentrierter Inhalt -->
+    <h2 style="margin-bottom:20px;">Bereit für den ersten Schritt?</h2><!-- kurze Überschrift -->
+    <a href="kontakt.html" class="btn btn-white">Kostenlose Beratung anfragen</a><!-- führt zur Kontakt-Seite -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: identisch auf jeder Seite -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+    <div class="footer-brand"><!-- linker Footer-Block: Logo-Karte und Adresse jetzt nebeneinander statt Adresse in einer Zeile darunter -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo für Lesbarkeit -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+    <div class="vaillant-badge"><!-- Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompaktes Vaillant-Logo -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- führt zur echten Impressum-Seite -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+  </div>
+</footer>
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->

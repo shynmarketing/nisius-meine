@@ -1,0 +1,8 @@
+{
+  "name": "nisius-heizungsbau-website",
+  "private": true,
+  "description": "Statische Website von Nisius Heizungsbau mit einer Vercel-Serverless-Funktion (api/kontakt.js) für den Versand des Anfrageformulars.",
+  "dependencies": {
+    "resend": "^3.2.0"
+  }
+}

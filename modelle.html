@@ -1,0 +1,132 @@
+<!DOCTYPE html><!-- Dokumenttyp: modernes HTML5 -->
+<html lang="de"><!-- Sprache Deutsch, wichtig für Screenreader & SEO -->
+<head><!-- Kopfbereich: unsichtbare Metadaten -->
+<meta charset="UTF-8"><!-- Zeichensatz UTF-8 für Umlaute (ä,ö,ü,ß) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- macht die Seite auf Handys responsiv -->
+<title>Modelle – Nisius Heizungsbau</title><!-- Titel im Browser-Tab -->
+<meta name="description" content="Vaillant Wärmepumpen von Nisius Heizungsbau: aroTHERM plus, aroTHERM Pro und aroTHERM Perform im Überblick."><!-- Beschreibung für Google-Suchergebnisse -->
+
+<!-- Schriftart Manrope wird lokal aus assets/fonts/ geladen (siehe assets/styles.css), keine Verbindung mehr zu Google-Servern noetig -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png"><!-- gleiches Favicon wie auf jeder Seite -->
+<link rel="stylesheet" href="assets/styles.css"><!-- gemeinsames Stylesheet, identisch auf jeder Seite eingebunden -->
+
+</head><!-- Ende des Kopfbereichs -->
+
+<body><!-- Beginn des sichtbaren Seiteninhalts -->
+
+<!-- ============================================================ -->
+<!-- HEADER: identisch auf jeder Seite, "Modelle" ist hier als aktiv markiert -->
+<!-- ============================================================ -->
+<header><!-- semantisches Header-Element für Zugänglichkeit/SEO -->
+  <div class="nav-inner"><!-- Flex-Zeile: Logo | Menü/Buttons -->
+    <a href="index.html" class="logo" aria-label="Nisius Heizungsbau – Startseite"><!-- Klick auf das Logo führt zur Startseite -->
+      <img class="nav-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- Original-Logo, transparenter Hintergrund -->
+    </a>
+    <p class="nav-tagline">Ihr Ansprechpartner für Wärmepumpen<br><span class="region">in der Region Meine</span></p><!-- regionale Variante -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input"><!-- unsichtbare Checkbox für das CSS-Hamburger-Menü -->
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menü öffnen und schließen"><!-- sichtbares Hamburger-Icon -->
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span><!-- drei Balken des Hamburger-Icons -->
+    </label>
+    <nav class="nav-links" aria-label="Hauptnavigation"><!-- semantisches nav-Element -->
+      <a href="leistungen.html">Leistungen</a><!-- führt zur Leistungen-Seite -->
+      <a href="ablauf.html">Ablauf</a><!-- führt zur Ablauf-Seite -->
+      <a href="modelle.html" class="active">Modelle</a><!-- aktueller Menüpunkt, deshalb Klasse "active" -->
+      <a href="kontakt.html">Kontakt</a><!-- führt zur Kontakt-Seite -->
+      <span class="nav-phone">📞 0178 8770044</span><!-- echte Telefonnummer -->
+      <a href="kontakt.html" class="btn btn-primary btn-small">Beratung anfragen</a><!-- Handlungsaufruf im Menü -->
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- SEITEN-KOPF: kompakter Titelbereich statt des großen Startseiten-Heros -->
+<!-- ============================================================ -->
+<section class="page-hero"><!-- gleicher Grünverlauf wie der große Hero, aber kompakter -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="eyebrow">Unsere Modelle</div><!-- Kategorie-Kennzeichnung -->
+    <h1>Vaillant Wärmepumpen, von uns eingebaut</h1><!-- Seitentitel -->
+    <p>Als Vaillant Premium Partner setzen wir auf bewährte Technik mit langer Ersatzteilverfügbarkeit.</p><!-- kurze Einleitung -->
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PRODUKTKARTEN: die drei angebotenen Vaillant-Wärmepumpen-Modelle -->
+<!-- ============================================================ -->
+<section id="modelle"><!-- Hauptinhalt der Seite -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="product-grid"><!-- responsives Produktraster -->
+
+      <div class="product-card"><!-- Produkt 1: Bestseller -->
+        <div class="product-top"><span class="tag">Bestseller</span><h3>aroTHERM plus</h3><p>Luft-Wasser-Wärmepumpe für Ein- und Zweifamilienhäuser</p></div><!-- grüner Kopfbereich mit Name & Kurzbeschreibung -->
+        <div class="product-body"><!-- weißer Kartenkörper -->
+          <p>Unser meistverbauter Einstieg in die Wärmepumpe – zuverlässig, leise und für die meisten Bestandsgebäude geeignet.</p><!-- Beschreibung -->
+          <a href="kontakt.html" class="btn btn-outline">Angebot anfragen</a><!-- Handlungsaufruf zur Kontakt-Seite -->
+        </div>
+      </div>
+
+      <div class="product-card"><!-- Produkt 2: Alternative -->
+        <div class="product-top"><span class="tag">Alternative</span><h3>aroTHERM Pro</h3><p>Alternativlösung für Ein- und Zweifamilienhäuser</p></div>
+        <div class="product-body">
+          <p>Die passende Alternative, wenn Grundstück, Budget oder Anforderungen ein anderes Modell sinnvoller machen.</p>
+          <a href="kontakt.html" class="btn btn-outline">Angebot anfragen</a>
+        </div>
+      </div>
+
+      <div class="product-card"><!-- Produkt 3: Mehrfamilienhaus -->
+        <div class="product-top"><span class="tag">Mehrfamilienhaus</span><h3>aroTHERM Perform</h3><p>Für größere Gebäude und höheren Wärmebedarf</p></div>
+        <div class="product-body">
+          <p>Ausgelegt für Mehrfamilienhäuser mit höherem Wärme- und Warmwasserbedarf, auch kaskadierbar.</p>
+          <a href="kontakt.html" class="btn btn-outline">Angebot anfragen</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FÖRDER-BANNER: staatlicher Zuschuss als eigener Blickpunkt -->
+<!-- ============================================================ -->
+<section class="alt-bg"><!-- alternierender Grünton zur Abgrenzung -->
+  <div class="wrap"><!-- zentrierter Inhalt -->
+    <div class="foerderung"><!-- grüne, abgerundete Banner-Fläche -->
+      <div><!-- linke Seite: Text -->
+        <div class="eyebrow">KfW-Förderung 2026</div><!-- Kategorie-Kennzeichnung -->
+        <h2>Bis zu 70&nbsp;% Zuschuss auf Ihre neue Wärmepumpe</h2><!-- Kernaussage des Banners -->
+      </div>
+      <div><!-- rechte Seite: nur noch der Button, die "70%"-Zahl wurde entfernt -->
+        <a href="kontakt.html" class="btn btn-white">Beratung anfragen</a><!-- Handlungsaufruf, führt zur Kontakt-Seite -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER: identisch auf jeder Seite -->
+<!-- ============================================================ -->
+<footer><!-- semantisches Footer-Element -->
+  <div class="wrap footer-grid"><!-- verteilte Fußzeile mit drei Blöcken -->
+    <div class="footer-brand"><!-- linker Footer-Block: Logo-Karte und Adresse jetzt nebeneinander statt Adresse in einer Zeile darunter -->
+      <div class="footer-logo-wrap"><!-- helle Karte hinter dem Logo für Lesbarkeit -->
+        <img class="footer-logo-img" src="assets/images/nisius-logo-footer.png" alt="Nisius Heizungsbau Logo"><!-- vollständiges Original-Logo mit Tagline -->
+      </div>
+      <address class="footer-address"><!-- echte Firmenadresse laut Impressum, jetzt auf drei eigenen Zeilen statt in einer langen Zeile -->
+        Nisius Heizungsbau GmbH &amp; Co.&nbsp;KG<br><!-- Zeile 1: Firmenname -->
+        Hauptstraße 67<br><!-- Zeile 2: Straße und Hausnummer -->
+        38547 Calberlah<!-- Zeile 3: Postleitzahl und Ort -->
+      </address>
+    </div>
+    <div class="vaillant-badge"><!-- Partner-Hinweis im Footer -->
+      <img src="assets/images/vaillant-logo.png" alt="Vaillant Logo" style="height:18px;"><!-- kompaktes Vaillant-Logo -->
+      <span class="vcap">Premium Partner · Meisterbetrieb seit über 25 Jahren</span><!-- Kurztext zur Partnerschaft -->
+    </div>
+    <div class="footer-links"><!-- rechtlich notwendige Links -->
+      <a href="impressum.html">Impressum</a><!-- führt zur echten Impressum-Seite -->
+      <a href="datenschutz.html">Datenschutz</a><!-- führt zur echten Datenschutz-Seite -->
+    </div>
+  </div>
+</footer>
+
+</body><!-- Ende des sichtbaren Inhalts -->
+</html><!-- Ende des Dokuments -->
